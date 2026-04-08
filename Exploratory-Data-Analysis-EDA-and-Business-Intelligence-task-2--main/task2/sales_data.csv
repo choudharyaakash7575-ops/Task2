@@ -1,0 +1,11 @@
+order_id,order_date,product_name,category,customer_name,city,quantity,price,revenue,marketing_spend
+1,2024-01-05,Phone,Electronics,Rahul,Delhi,2,15000,30000,5000
+2,2024-01-10,Laptop,Electronics,Amit,Mumbai,1,50000,50000,8000
+3,2024-02-15,Shoes,Fashion,Priya,Pune,3,2000,6000,1000
+4,2024-02-20,Tshirt,Fashion,Neha,Delhi,5,500,2500,500
+5,2024-03-05,Watch,Accessories,Rohit,Jaipur,2,3000,6000,1500
+6,2024-03-18,Phone,Electronics,Amit,Mumbai,1,15000,15000,4000
+7,2024-04-01,Shoes,Fashion,Rahul,Delhi,2,2000,4000,800
+8,2024-04-10,Laptop,Electronics,Priya,Pune,1,55000,55000,9000
+9,2024-05-05,Watch,Accessories,Neha,Delhi,3,3500,10500,2000
+10,2024-05-20,Tshirt,Fashion,Rohit,Jaipur,4,600,2400,600
